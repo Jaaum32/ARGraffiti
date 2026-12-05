@@ -1,0 +1,55 @@
+# ---------------------------------------------------------------
+# Unity — pastas geradas automaticamente (recriadas ao abrir o projeto)
+# ---------------------------------------------------------------
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+
+# Builds e APKs
+/[Bb]uild/
+/[Bb]uilds/
+/Apks/
+*.apk
+*.aab
+*.unitypackage
+
+# Arquivos de IDE (o Unity recria .sln/.csproj sozinho)
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Arquivos gerados em runtime / crash
+sysinfo.txt
+crashlytics-build.properties
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------
+# Específico deste projeto
+# ---------------------------------------------------------------
+# Pacote de plantas de terceiros que não é usado na cena
+/Assets/Models/
+/Assets/Models.meta
